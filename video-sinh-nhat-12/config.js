@@ -2,7 +2,7 @@
 // Ảnh: đặt vào thư mục "anh", đặt tên theo năm: 2015.jpg, 2016.jpg, ... 2026.jpg
 // (chấp nhận .jpg / .jpeg / .png). Thiếu ảnh năm nào, video tự hiện khung trang trí cho năm đó.
 window.CONFIG = {
-  tenCon: "Con yêu",                 // Tên hoặc tên ở nhà của con, ví dụ "Bin", "Na"
+  tenCon: "Bảo Bảo",                 // Tên hoặc tên ở nhà của con, ví dụ "Bin", "Na"
   loiKy: "Yêu con thật nhiều · Bố Mẹ",
 
   nam: [

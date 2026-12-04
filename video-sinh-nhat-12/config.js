@@ -6,7 +6,7 @@ window.CONFIG = {
   loiKy: "Yêu con thật nhiều · Bố Mẹ",
 
   nam: [
-    { nam: 2015, nhan: "Ngày đầu tiên", loi: "Đêm Giáng sinh, con đến – món quà quý giá nhất của bố mẹ", icon: "👶" },
+    { nam: 2015, nhan: "Những ngày đầu tiên", loi: "Đêm Giáng sinh, con đến – món quà quý giá nhất của bố mẹ", icon: "👶", fy: .62 },
     { nam: 2016, nhan: "Những tháng đầu đời", loi: "Bụ bẫm, mắt tròn xoe, tay nhỏ xíu", fy: .28 },
     { nam: 2017, nhan: "Tròn 1 tuổi",  loi: "Đội nón đi chơi, ngó nghiêng cả thế giới", fx: .55, fy: .4 },
     { nam: 2019, nhan: "3 tuổi",       loi: "Má kề má cùng mẹ – giận dỗi cũng đáng yêu", fy: .5 },

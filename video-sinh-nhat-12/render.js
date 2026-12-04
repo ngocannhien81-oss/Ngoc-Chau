@@ -48,7 +48,8 @@ function findPhotos() {
 
   if (PREVIEW) {
     fs.mkdirSync(path.join(DIR, 'xem-thu'), { recursive: true });
-    for (const t of [2, 5, 7.5, 11.5, 31.5, 55, 62, 66]) {
+    const n = await page.evaluate(() => CONFIG.nam.length);
+    for (const t of [2, 5, ...Array.from({ length: n }, (_, i) => 6 + i * 4.5 + 2.2), total - 6, total - 1.2]) {
       fs.writeFileSync(path.join(DIR, 'xem-thu', `khung-${String(t).replace('.', '_')}s.jpg`), await grab(t));
     }
     console.log('Đã lưu ảnh xem thử trong thư mục xem-thu/');
